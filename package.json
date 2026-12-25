@@ -1,0 +1,27 @@
+{
+  "name": "tongkrongan",
+  "version": "1.0.0",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/engine.test.js test/bots.test.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@fontsource-variable/onest": "^5.3.2",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/chango": "^5.3.1",
+    "@fontsource/protest-revolution": "^5.3.1",
+    "chess.js": "^1.4.0",
+    "qrcode-generator": "^2.0.4"
+  }
+}

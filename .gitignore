@@ -1,0 +1,17 @@
+node_modules/
+blender/out/
+__pycache__/
+.DS_Store
+tongkrongan.zip
+*.zip
+
+# sisa versi lama
+blender/v1/
+public/img/av_oren.webp
+public/img/av_serigala.webp
+public/img/av_kodok.webp
+public/img/av_ayam.webp
+public/img/av_pocong.webp
+public/img/av_robot.webp
+public/img/av_pakde.webp
+public/img/av_kerbau.webp
